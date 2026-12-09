@@ -10,12 +10,11 @@
       content="hSfaXrFQ7sGBd8Io2NgmXJRGEhjqVbHd1sTLmyPbBFI"
     />
 
-    <!-- Fonts (self-hosted): masthead blackletter (~5 KB) + headline font. Both preloaded. -->
-    <link rel="preload" href="/fonts/pirata-one-masthead.woff2" as="font" type="font/woff2" crossorigin />
+    <!-- Headline font (self-hosted, latin subset): the only web font, so the only preload. -->
     <link rel="preload" href="/fonts/playfair-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 
     <title>Ajeem Suban — AI Engineer &amp; Developer | The Ajeem Times</title>
-    <meta name="description" content="Ajeem Suban (AJEEM.S) is an AI Engineer &amp; Developer from Tamil Nadu. Projects: TAMIL-AI.ME, AIRES, SECRAIN, CULLINAN AI, TITAN, Eye-Care-Tool and ROGERS." />
+    <meta name="description" content="Ajeem Suban (AJEEM.S) is an AI Engineer &amp; Developer from Tamil Nadu. Projects: TAMIL-AI.ME, AIRES, SECRAIN, CULLINAN AI, TITAN Eye-Care-Tool, ROGERS." />
     <meta name="author" content="Ajeem Suban" />
     <meta name="application-name" content="Ajeem Suban" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLM-readable summary" />
@@ -177,7 +176,7 @@
             </p>
             <div class="statrow">
               <aside class="stat" aria-label="Projects"><strong>9</strong><span>projects</span></aside>
-              <aside class="stat" aria-label="Certifications"><strong>8</strong><span>certifications</span></aside>
+              <aside class="stat" aria-label="Certifications"><strong>10</strong><span>certifications</span></aside>
             </div>
           </div>
           <div class="box proof">
@@ -418,7 +417,7 @@
           <div class="box">
             <h3 class="kicker">In the archive</h3>
             <p>
-              Two more projects (<strong class="pn">VCH-AGENT</strong> and <strong class="pn">news-bot</strong>) and eight certificates have their own pages.
+              Two more projects (<strong class="pn">VCH-AGENT</strong> and <strong class="pn">news-bot</strong>) and ten certificates have their own pages.
             </p>
             <p>
               <a class="textlink" href="/projects.html">All projects</a> ·
@@ -434,24 +433,9 @@
 
       <!-- CONTACT -->
       <section class="contact reveal" id="contact" aria-labelledby="contact-h">
-        <div class="contact-grid">
-          <div class="contact-main">
-            <p class="kicker">Letters to the Editor</p>
-            <h2 class="sec-title" id="contact-h">Contact the Editor</h2>
-            <p class="avail"><strong>Available for collaboration.</strong> Email is the quickest way to reach me.</p>
-            <a class="mail" href="mailto:ajeemsuban060@gmail.com"><svg class="ic i-gmail" aria-hidden="true" focusable="false"><use href="/icons.svg#i-gmail"/></svg>ajeemsuban060@gmail.com</a>
-          </div>
-          <div class="contact-dir">
-            <h3 class="kicker">Elsewhere</h3>
-            <ul class="directory">
-              <li><a href="https://github.com/ajeem-suban" target="_blank" rel="me noopener noreferrer"><svg class="ic i-github" aria-hidden="true" focusable="false"><use href="/icons.svg#i-github"/></svg><span class="dn">GitHub</span><span class="dh">ajeem-suban</span></a></li>
-              <li><a href="https://www.linkedin.com/in/ajeem-suban/" target="_blank" rel="me noopener noreferrer"><svg class="ic i-linkedin" aria-hidden="true" focusable="false"><use href="/icons.svg#i-linkedin"/></svg><span class="dn">LinkedIn</span><span class="dh">in/ajeem-suban</span></a></li>
-              <li><a href="https://huggingface.co/AJEEM-SUBAN" target="_blank" rel="me noopener noreferrer"><svg class="ic i-huggingface" aria-hidden="true" focusable="false"><use href="/icons.svg#i-huggingface"/></svg><span class="dn">Hugging Face</span><span class="dh">AJEEM-SUBAN</span></a></li>
-              <li><a href="/resume.pdf" target="_blank" rel="noopener noreferrer"><svg class="ic i-doc" aria-hidden="true" focusable="false"><use href="/icons.svg#i-doc"/></svg><span class="dn">Resume</span><span class="dh">PDF</span></a></li>
-            </ul>
-          </div>
-        </div>
-        <p class="contact-foot">Based in Perambalur, Tamil Nadu</p>
+        <h2 class="sec-title" id="contact-h">Contact the Newsroom</h2>
+        <p><strong>Available for collaboration.</strong> The quickest way to reach me is email.</p>
+        <ul><li><a class="btn btn-solid" href="mailto:ajeemsuban060@gmail.com"><svg class="ic i-gmail" aria-hidden="true" focusable="false"><use href="/icons.svg#i-gmail"/></svg>ajeemsuban060@gmail.com</a></li><li><a class="btn" href="https://github.com/ajeem-suban" target="_blank" rel="me noopener noreferrer"><svg class="ic i-github" aria-hidden="true" focusable="false"><use href="/icons.svg#i-github"/></svg>GitHub</a></li><li><a class="btn" href="https://www.linkedin.com/in/ajeem-suban/" target="_blank" rel="me noopener noreferrer"><svg class="ic i-linkedin" aria-hidden="true" focusable="false"><use href="/icons.svg#i-linkedin"/></svg>LinkedIn</a></li><li><a class="btn" href="https://huggingface.co/AJEEM-SUBAN" target="_blank" rel="me noopener noreferrer"><svg class="ic i-huggingface" aria-hidden="true" focusable="false"><use href="/icons.svg#i-huggingface"/></svg>Hugging Face</a></li><li><a class="btn" href="/resume.pdf" target="_blank" rel="noopener noreferrer"><svg class="ic i-doc" aria-hidden="true" focusable="false"><use href="/icons.svg#i-doc"/></svg>Resume (PDF)</a></li></ul>
       </section>
     </main>
 
@@ -461,5 +445,16 @@
         <span><a href="/projects.html">Projects</a> · <a href="/certifications.html">Certifications</a> · <a href="/llms.txt">llms.txt</a></span>
       </div>
     </footer>
+
+    <!-- Vercel Web Analytics (served by Vercel at this path). Injected from JS so the build has nothing to bundle. -->
+    <script>
+      window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+      (function () {
+        var s = document.createElement("script");
+        s.defer = true;
+        s.src = "/_vercel/insights/script.js";
+        document.head.appendChild(s);
+      })();
+    </script>
   </body>
 </html>
